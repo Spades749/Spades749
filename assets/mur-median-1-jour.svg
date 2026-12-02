@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-88.89 0 488.89 1073.02" width="154" height="338"><title>Gueux VS Mafieux</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-88.89 0 488.89 1117.46" width="154" height="352"><title>Gueux VS Mafieux</title><style>
 .eclat { translate: -60px 0; }
 @media (prefers-reduced-motion: no-preference) {
 	.eclat { animation: eclat 9s linear infinite both; }
@@ -90,4 +90,4 @@
 <path d="M-1,868 H4 a5,5 0 0 1 0,10 H-1 Z" fill="url(#dorure)"/>
 </g></g>
 <rect x="-61" y="937" width="461" height="14" fill="url(#ombre-au-sol)"/>
-<g transform="translate(34.58 1004.94) scale(0.07302)" fill="#17245c"><use href="#g0"/><use href="#g1" x="379"/><use href="#g2" x="711"/><use href="#g1" x="989"/><use href="#g3" x="1324"/><use href="#g4" x="1734"/><use href="#g5" x="2096"/><use href="#g6" x="2503"/><use href="#g7" x="2974"/><use href="#g8" x="3261"/><use href="#g2" x="3610"/><use href="#g1" x="3888"/><use href="#g3" x="4224"/></g><g transform="translate(84.06 1056.37) scale(0.06349)" fill="#3b4474"><use href="#g9"/><use href="#ga" x="281"/><use href="#g9" x="562"/><use href="#gb" x="843"/><use href="#gc" x="1234"/><use href="#gd" x="1494"/><use href="#ge" x="1863"/><use href="#gf" x="2177"/><use href="#gg" x="2344"/><use href="#gh" x="2533"/><use href="#gi" x="2780"/><use href="#gj" x="3040"/><use href="#gk" x="3357"/></g></svg>
+<g transform="translate(34.58 1048.75) scale(0.07302)" fill="#17245c"><use href="#g0"/><use href="#g1" x="379"/><use href="#g2" x="711"/><use href="#g1" x="989"/><use href="#g3" x="1324"/><use href="#g4" x="1734"/><use href="#g5" x="2096"/><use href="#g6" x="2503"/><use href="#g7" x="2974"/><use href="#g8" x="3261"/><use href="#g2" x="3610"/><use href="#g1" x="3888"/><use href="#g3" x="4224"/></g><g transform="translate(84.06 1100.17) scale(0.06349)" fill="#3b4474"><use href="#g9"/><use href="#ga" x="281"/><use href="#g9" x="562"/><use href="#gb" x="843"/><use href="#gc" x="1234"/><use href="#gd" x="1494"/><use href="#ge" x="1863"/><use href="#gf" x="2177"/><use href="#gg" x="2344"/><use href="#gh" x="2533"/><use href="#gi" x="2780"/><use href="#gj" x="3040"/><use href="#gk" x="3357"/></g></svg>
