@@ -1,0 +1,72 @@
+{
+	"version": 1,
+	"dernierCommit": "2026-12-05",
+	"commits": 2609,
+	"lignesCpp": 100382,
+	"phases": [
+		{
+			"id": "P1",
+			"nom": {
+				"fr": "Bibles",
+				"en": "Design bibles"
+			},
+			"periode": {
+				"fr": "novembre 2026",
+				"en": "November 2026"
+			},
+			"etat": "fini"
+		},
+		{
+			"id": "P2",
+			"nom": {
+				"fr": "Socle",
+				"en": "Foundation"
+			},
+			"periode": {
+				"fr": "décembre 2026",
+				"en": "December 2026"
+			},
+			"etat": "en-cours"
+		},
+		{
+			"id": "P3",
+			"nom": {
+				"fr": "Prototype de combat",
+				"en": "Combat prototype"
+			},
+			"periode": {
+				"fr": "janvier 2027",
+				"en": "January 2027"
+			},
+			"etat": "en-cours"
+		},
+		{
+			"id": "P4",
+			"nom": {
+				"fr": "Tranche verticale",
+				"en": "Vertical slice"
+			},
+			"etat": "a-venir"
+		},
+		{
+			"id": "P5",
+			"nom": {
+				"fr": "Contenu",
+				"en": "Content"
+			},
+			"periode": {
+				"fr": "printemps et été 2027",
+				"en": "spring and summer 2027"
+			},
+			"etat": "a-venir"
+		},
+		{
+			"id": "P6",
+			"nom": {
+				"fr": "Steam",
+				"en": "Steam"
+			},
+			"etat": "a-venir"
+		}
+	]
+}
