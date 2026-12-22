@@ -1,8 +1,8 @@
 {
 	"version": 1,
 	"dernierCommit": "2026-12-22",
-	"commits": 4160,
-	"lignesCpp": 162535,
+	"commits": 4309,
+	"lignesCpp": 170141,
 	"phases": [
 		{
 			"id": "P1",
@@ -46,7 +46,7 @@
 				"fr": "Tranche verticale",
 				"en": "Vertical slice"
 			},
-			"etat": "a-venir"
+			"etat": "en-cours"
 		},
 		{
 			"id": "P5",
